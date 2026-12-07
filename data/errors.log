@@ -231,3 +231,4 @@
 2026-12-05 22:10 KST - API 호출 실패: curl exit 35 (connect error), topis.seoul.go.kr 연결 끊김 (ws_closed_mid_exchange via agent proxy), axisDirDivCd=1 HTTP 000 (axisDirDivCd=2는 HTTP 200 수신); 재시도 없이 수집 중단
 2026-12-06 18:10 KST - API 호출 실패: curl exit 35 (connect error), topis.seoul.go.kr 연결 끊김 (ws_closed_mid_exchange via agent proxy), axisDirDivCd=2 HTTP 000 (axisDirDivCd=1은 HTTP 200 수신); 재시도 없이 수집 중단
 2026-12-06 22:40 KST - API 호출 실패: topis.seoul.go.kr 연결 끊김, axisDirDivCd=1 HTTP 000 (axisDirDivCd=2는 HTTP 200 수신); 재시도 없이 수집 중단
+2026-12-07 18:10 KST - API 호출 실패: topis.seoul.go.kr 연결 끊김, axisDirDivCd=2 HTTP 000 (axisDirDivCd=1은 HTTP 200 수신); 재시도 없이 수집 중단
