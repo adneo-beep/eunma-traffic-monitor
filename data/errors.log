@@ -252,3 +252,4 @@
 2026-12-12 20:35 KST - API 호출 실패: topis.seoul.go.kr 연결 끊김 (Connection reset by peer / ws_closed_mid_exchange), axisCd=217 axisDirDivCd=2(삼성로 하행) 조회 실패; 재시도 없이 수집 중단
 2026-12-12 21:35 KST - API 호출 실패: topis.seoul.go.kr 연결 끊김 (curl exit 35/ws_closed_mid_exchange), axisCd=217 axisDirDivCd=1(삼성로 상행) 조회 실패 (axisDirDivCd=2는 HTTP 200 수신); 재시도 없이 수집 중단
 2026-12-13 17:10 KST - API 호출 실패: topis.seoul.go.kr 연결 끊김 (Connection reset by peer / ws_closed_mid_exchange), axisCd=102 axisDirDivCd=1(도곡로 상행) 조회 실패; 재시도 없이 수집 중단
+2026-12-13 17:36 KST - API 호출 실패: topis.seoul.go.kr 연결 끊김 (curl exit 35/SSL connect error), axisCd=217 axisDirDivCd=1(삼성로 상행) 조회 실패 (axisDirDivCd=2는 HTTP 200 수신); 재시도 없이 수집 중단
